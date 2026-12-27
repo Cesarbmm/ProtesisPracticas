@@ -1,0 +1,32 @@
+{
+  "wrist": "hand_r",
+  "digits": {
+    "thumb": [
+      "thumb_01_r",
+      "thumb_02_r",
+      "thumb_03_r"
+    ],
+    "index": [
+      "index_01_r",
+      "index_02_r",
+      "index_03_r"
+    ],
+    "middle": [
+      "middle_01_r",
+      "middle_02_r",
+      "middle_03_r"
+    ],
+    "ring": [
+      "ring_01_r",
+      "ring_02_r",
+      "ring_03_r"
+    ],
+    "pinky": [
+      "pinky_01_r",
+      "pinky_02_r",
+      "pinky_03_r"
+    ]
+  },
+  "palm_normal_sign": 1,
+  "bone_heuristic": "TEMPERANCE"
+}

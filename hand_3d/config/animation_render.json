@@ -1,0 +1,12 @@
+{
+  "perspective": "three_quarter",
+  "engine": "BLENDER_WORKBENCH",
+  "width": 1920,
+  "height": 1080,
+  "crf": 16,
+  "encoder_preset": "fast",
+  "preview_width": 480,
+  "preview_height": 270,
+  "preview_fps": 24,
+  "preview_crf": 23
+}

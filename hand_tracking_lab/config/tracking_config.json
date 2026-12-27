@@ -1,0 +1,13 @@
+{
+  "camera": 0,
+  "width": 640,
+  "height": 480,
+  "fps": 30,
+  "inference_fps_limit": 0,
+  "mirror_preview": true,
+  "target_hand": "Right",
+  "tracking": {"detection": 0.5, "presence": 0.5, "tracking": 0.5},
+  "calibration": {"hold_s": 2.0, "repetitions": 3, "min_samples": 10},
+  "filter": {"mode": "ema", "tau_s": 0.065, "reset_gap_s": 0.3},
+  "ring_weight": 0.5
+}

@@ -4,6 +4,8 @@ Repositorio principal del proyecto **EMG_Prosthesis_TD3**, orientado al control 
 
 Repositorio público: https://github.com/Cesarbmm/ProtesisPracticas
 
+[Mano 3D · rig, animación, laboratorio óptico y alcance](docs/MANO_3D.md)
+
 ## Estado oficial del proyecto
 
 La rama `main` contiene la línea publicada y reproducible del proyecto:

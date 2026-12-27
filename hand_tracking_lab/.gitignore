@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+data/*
+models/*.task
+*.partial
+
+reports/*.json
+reports/*.png
+reports/camera_diagnostics/
+*.mp4
+*.csv

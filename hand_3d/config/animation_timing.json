@@ -1,0 +1,9 @@
+{
+  "fps": 60,
+  "timing_mode": "fixed_duration",
+  "initial_hold_s": 1.0,
+  "movement_duration_s": 3.0,
+  "final_hold_s": 1.0,
+  "full_range_duration_s": 4.0,
+  "easing": "smoothstep"
+}

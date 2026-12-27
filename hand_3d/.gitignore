@@ -1,0 +1,8 @@
+__pycache__/
+*.blend1
+reports/calibration_preview/
+
+animations/mp4/
+animations/preview/
+reports/*.json
+reports/*_validation.png
