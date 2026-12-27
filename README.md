@@ -4,6 +4,8 @@ Repositorio principal del proyecto **EMG_Prosthesis_TD3**, orientado al control 
 
 Repositorio público: https://github.com/Cesarbmm/ProtesisPracticas
 
+[Investigación Myo V1 · historia, resultados, límites y reproducción](docs/investigacion/README.md)
+
 ## Estado oficial del proyecto
 
 La rama `main` contiene la línea publicada y reproducible del proyecto:
