@@ -1,0 +1,31 @@
+{
+  "phase3": "run_20261122_161348",
+  "seed": 7250,
+  "bootstrap": 5000,
+  "primary_signal": "MOVE inicial 100 muestras. Mediana de seis repeticiones por condición/canal. Pearson entre perfiles RMS de ocho canales, mediana de condiciones comunes por persona. Complementos MAV y WL por paso, coseno, RMSE y cambio porcentual del perfil medio. Sin ICC global.",
+  "within": "RMSE por pares de trials de la misma condición dentro y entre capturas, medianas separadas, peso igual de las dos capturas. Referencia espacial intrasesión medianas de repeticiones alternas.",
+  "pairs": "Pares TRANSFER de F3. Tres pares TRIPLE adicionales separados. Cronología UTC.",
+  "primary_transfer": "Reproducir TRANSFER y TRIPLE para cuatro tareas y verificar cada predicción, antes del resto de ajustes. Comparación A/B/C sobre los mismos bloques 2 y 3 de la captura posterior. A entrena bloque 1 posterior, B captura anterior entera, C añade las primeras 1 o 2 repeticiones por condición del bloque 1 posterior. Todos los ajustes vuelven a estimar StandardScaler y logística L2 de F3 sólo en train.",
+  "controls": [
+    "A/B con primer bloque y mismo tamaño",
+    "LOSO de F3 sobre idéntica prueba",
+    "MOVE de 0,5 a 1 s",
+    "PREPARE inicial",
+    "canales pares e impares",
+    "normalización de escala por trial por norma L2 de RMS, sin usar otros trials",
+    "C estricto, permitir no evaluable por falta de cobertura",
+    "evaluación emparejada de sensibilidad sobre intersección con MOVE"
+  ],
+  "tasks": [
+    "direction",
+    "opening_level",
+    "closing_level",
+    "eight"
+  ],
+  "uncertainty": "Medianas, IQR y media, IC percentil para la media mediante remuestreo por participante, sensibilidad leave-one-person-out. Diferencias de BA emparejadas por persona. Asociaciones de rango sólo descriptivas. Excluir TRIPLE de toda inferencia.",
+  "calibration": [
+    1,
+    2
+  ],
+  "date_note": "Diseño retrospectivo fijado antes de analizar los resultados longitudinales. Las fechas de captura no certifican las visitas planificadas."
+}

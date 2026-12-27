@@ -1,0 +1,12 @@
+# Reutilización científica bajo las restricciones observadas
+
+| Pregunta | Datos utilizables | Evidencia e interpretación |
+|---|---|---|
+| ¿Funcionó la adquisición y qué escala tiene la señal? | Subconjunto A. Mantener separadas las capturas completas y las abortadas. Se pueden estudiar amplitud, clipping, planitud, repeticiones y regularidad nominal. | Los {{sha_mat|n}} MAT definitivos superaron el cotejo con el manifest. Los avisos de canal y el contexto del precheck se conservan. Una fila anterior al estímulo puede contener actividad muscular real. |
+| ¿Qué actividad se observa bajo una fase guardada? | Muestras interiores de B para preguntas de cobertura. Para amplitudes por fase usar la máscara específica y los canales válidos. C es apropiado para preguntas que requieren todas las fases del trial. | En MOVE hay {{MOVE_selected_trials|n}} trials por fase y en RELEASE {{RELEASE_selected_trials|n}}. Explicitar posición y denominador; el segmento ausente sigue siendo desconocido. |
+| ¿Se distinguen etiquetas instruidas? | Primer intervalo común de MOVE en capturas completas con todos los canales solicitados. Control PREPARE en los mismos file_id. | Estudio exploratorio de etiquetas con partición por persona o captura. Las ventanas guardadas permiten medir sensibilidad a duración, canal y selección. |
+| ¿Cuánto cambia una persona al volver? | Pares de F4, ocho condiciones comunes y perfil en la misma ventana. Mantener la persona con tres capturas separado. | Útil para estimar cambios de forma y escala y para comparar presupuestos de calibración con evaluación posterior fija. El entrenamiento longitudinal se limita a pocas visitas y tiempos cortos. |
+| ¿Se puede entrenar un estimador supervisado de apertura? | Falta una trayectoria de apertura sincronizada. La IMU mide el sensor de antebrazo y target_aperture describe una instrucción. | Se pueden estudiar hipótesis sobre actividad y etiquetas. El error físico de estimación permanece indeterminado. |
+| ¿Funciona un controlador proporcional de prótesis? | La campaña carece de salida motora medida, realimentación de hardware y evaluación prospectiva en lazo cerrado. | Los métodos de QC, máscaras y validación pueden reutilizarse; la demostración del controlador exige un experimento distinto. |
+
+La reutilización científica descrita presupone acceso autorizado. El expediente permite discutir factibilidad analítica; la autorización para cesión, licencia y población de posibles reutilizadores permanece pendiente.

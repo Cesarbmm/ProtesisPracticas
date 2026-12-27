@@ -1,0 +1,22 @@
+{
+  "phase2_run": "run_20261122_115126",
+  "seed": 7250,
+  "primary": {"task":"direction","model":"logistic","window":"move0","partition":"LOSO","statistic":"media de balanced accuracy por persona"},
+  "tasks":["direction","opening_level","closing_level","eight"],
+  "models":{"majority":"mayoría de entrenamiento, desempate lexicográfico","logistic":"L2, C=1, lbfgs, max_iter=2000","lda":"lsqr con shrinkage=auto","linear_svm":"LinearSVC, C=1, dual=false, max_iter=5000"},
+  "training":"Un pipeline por fold; StandardScaler ajustado sólo a train. Sin tuning ni calibración del sujeto de prueba. Un trial, un voto de entrenamiento.",
+  "features":["rms","mav","sd","wl"],
+  "channels":[1,2,3,4,5,6,7,8],
+  "main_window":"Primer bin nominal MOVE de 500 ms, 100 muestras contiguas con etiqueta original y máscara de fase 2. Exigir canales solicitados utilizables. Nunca rellenar valores ausentes.",
+  "secondary":"Los cuatro modelos en las cuatro tareas LOSO. Logística para transferencia anterior->posterior entre exactamente dos capturas completas evaluables, todos los pares de la persona con tres capturas por separado y bloques completos dentro de captura.",
+  "controls":["move_second500","full_move","full_move_mean_step","prepare0","position_only","odd_channels","even_channels","rms_only","strict_C"],
+  "control_details":"Segundo bin MOVE de 500 ms; MOVE observado entero con WL suma y control de longitud con WL/(N-1); PREPARE primer bin; sólo bloque y tercio de posición dentro de bloque para el diagnóstico. Pares/impares son subconjuntos fijos alternos del brazalete. C utiliza su propia máscara.",
+  "paired_prepare_control":"Repetir MOVE inicial sobre exactamente los file_id utilizables en PREPARE; declarar pérdidas por canales.",
+  "permutations":99,
+  "null":"Logística LOSO del diseño de referencia, para cada tarea, reentrenada en cada permutación. Barajar y dentro de sujeto/captura/bloque en el universo de cada tarea. Mantener un trial por fila. Distribución descriptiva sin valores p.",
+  "bootstrap":2000,
+  "uncertainty":"Percentiles 2,5 y 97,5 remuestreando personas y promediando sus métricas. Para varias capturas/folds primero promediar la métrica dentro de persona. No reajustar modelos dentro del bootstrap; incertidumbre condicional.",
+  "metrics":"BA y F1 macro sobre clases verdaderas presentes en la unidad, precisión y recall por clase con soporte, matriz de conteos, MAE ordinal en pasos de nivel. Informar clases sin soporte y alcance de las comparaciones.",
+  "budget":"Una configuración fija por modelo; CPU local, un hilo. 99 x 12 ajustes nulos por tarea. Sin búsqueda.",
+  "interpretation":"Niveles instruidos. Segmentación retrospectiva por reloj y QC de Fase 2. No es una evaluación en línea."
+}

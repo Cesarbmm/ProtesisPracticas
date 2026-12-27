@@ -1,0 +1,13 @@
+{
+  "primary_cohort": "principal",
+  "phase_threshold": 0.75,
+  "minimum_channels": 7,
+  "sensitivity_coverage": [0.50, 0.75, 0.90],
+  "sensitivity_channels": [6, 7, 8],
+  "window_samples": 50,
+  "equal_onset_samples": 100,
+  "spectral_alternative_segment": 200,
+  "spectral_alternative_hop": 100,
+  "spectral_centers_hz": [50, 60],
+  "spectral_flanks_hz": [3, 5]
+}

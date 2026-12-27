@@ -1,0 +1,16 @@
+{
+  "nominal_hz": 200,
+  "time_tolerance_s": 1e-9,
+  "irregular_step_tolerance_s": 0.0005,
+  "window_samples": 200,
+  "welch_segment_samples": 128,
+  "welch_hop_samples": 64,
+  "minimum_welch_segments": 2,
+  "flat_range": 1e-12,
+  "clip_fraction_max": 0.01,
+  "repeated_row_fraction_max": 0.05,
+  "phase_coverage_min": 0.75,
+  "usable_channels_min": 7,
+  "sensitivity_phase": [0.25, 0.5, 0.75, 0.9],
+  "sensitivity_channels": [6, 7, 8]
+}

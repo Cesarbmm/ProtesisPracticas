@@ -1,0 +1,31 @@
+# Viabilidad editorial por tipo de artículo
+
+**Fecha de consulta de las fuentes públicas: 25 de noviembre de 2026.** La primera vía defendible es un artículo metodológico sobre el efecto de la selección temporal y de las instrucciones en la interpretación de la sEMG. La segunda depende de que exista una vía institucional de reutilización de datos humanos.
+
+## A · Investigación metodológica
+
+**Pregunta central.** ¿En qué medida cambian cobertura, separabilidad y transferencia cuando el tiempo EMG está reconstruido, las instrucciones fijan la postura de partida y el nivel determina la duración? La contribución es el encadenamiento verificable desde reloj y máscara hasta controles de predicción y transferencia. Un hallazgo desfavorable forma parte de esa respuesta: incluso con archivos técnicamente íntegros, el rendimiento de dirección en usuarios nuevos es modesto y la clasificación de niveles pierde gran parte de su ventaja al fijar el tiempo observado.
+
+**Estado del arte.** EMG-EPN-612 describe cinco gestos en 612 usuarios con Myo, recursos de evaluación y ejemplos de código; sirve como precedente de documentación y evaluación. GrabMyo documenta mediciones en distintos días y la cuestión del cambio de condiciones de registro. Ninapro ejemplifica la diferencia entre estímulo prescrito y cinemática registrada instrumentalmente. Antes de enviar conviene completar una revisión bibliográfica dirigida a sincronización de sEMG comercial, evaluación fuera de persona y duración como confusor. El expediente no reivindica prioridad ni superioridad frente a esos trabajos. [Benalcázar y colaboradores, *Scientific Data*](https://www.nature.com/articles/s41597-026-08297-7) · [GrabMyo](https://www.nature.com/articles/s41597-022-01836-y) · [Ninapro](https://www.nature.com/articles/sdata201453)
+
+**Adecuación preliminar.** PLOS ONE es una candidata metodológica por sus criterios de solidez técnica, conclusiones sustentadas, ética y disponibilidad. La guía exige documentar la evaluación ética pertinente y el consentimiento en investigación con participantes. Su política de datos contempla restricciones justificadas y exige describir cómo se tramita el acceso institucional cuando corresponda. El equipo debe establecer su situación documental real antes de seleccionar revista. [Criterios de publicación](https://journals.plos.org/plosone/s/criteria-for-publication) · [Guía de envío](https://journals.plos.org/plosone/s/submission-guidelines) · [Política de datos](https://journals.plos.org/plosone/s/data-availability)
+
+**Paquete principal.** Figuras del protocolo y selección, reloj y cobertura, predicción LOSO y matrices, controles de postura/duración y estabilidad/transferencia. Tablas principales propuestas: denominadores por población y política, cuatro tareas LOSO con incertidumbre, y estabilidad y cambios A/B/C en la misma prueba. El resumen y la discusión deben conservar sincronía incierta, dependencia de la postura y la duración, unidad independiente pequeña y falta de referencia física. Las condiciones de reclutamiento, bitácora de visitas, financiación, declaración de intereses y revisión humana del manuscrito siguen pendientes.
+
+## B · Descriptor de dataset
+
+Scientific Data pide explicar métodos, Data Records, validación técnica y reutilización. Para datos humanos exige su checklist y contempla modalidades de acceso abierto o controlado según sensibilidad y condiciones. Un descriptor centrado en documentación debe separar la validación técnica de las hipótesis sobre desempeño predictivo. [Guía de presentación](https://www.nature.com/sdata/submission-guidelines) · [Política para datos y acceso](https://www.nature.com/sdata/policies/data-policies)
+
+| Elemento | Evidencia disponible | Estado para descriptor |
+|---|---|---|
+| Métodos, esquema y procedencia | Protocolo oficial, diccionario de F0, manifest seudónimo, huellas, software y máscaras | Documentación técnica utilizable. Completar reclutamiento y condiciones de visita. |
+| Validación técnica | Integridad por archivo, QC por canal, comparación de relojes, cobertura y sensibilidad | Suficiente para redactar validación con restricciones de uso. |
+| Reutilización | Scripts locales, contratos MAT, etiquetas nominales, código de ejemplo de análisis y denominadores | Preparar documentación de acceso, licencia y versión citable sólo tras la decisión institucional. |
+| Identidad | Tabla de correspondencia privada, rutas nominales, posibles campos identificadores dentro de MAT y metadatos. Un seudónimo no garantiza anonimato. | Revisar riesgo de reidentificación por combinación de fechas, capturas, señales y claves antes de definir cualquier modalidad. |
+| Evaluación ética y consentimiento | El expediente científico local no acredita dictamen, exención aplicable, versión de consentimiento ni autorización para reutilización y cesión | **Pendiente de documentación institucional verificable.** La autorización de participar y la de compartir deben examinarse por separado. |
+| Acceso y gobernanza | No se acreditó repositorio autorizado, comité custodio, términos de uso ni proceso de solicitud | La viabilidad editorial del descriptor queda indeterminada. No hay un depósito público preparado. |
+| Disponibilidad de código | Runners, pruebas y entornos locales trazables; la rama y el HEAD no demuestran que esos scripts estén publicados | Revisar derechos, licencias de dependencias y versión pública antes de declarar disponibilidad. |
+
+El artículo de EMG-EPN-612 y la ficha pública del laboratorio demuestran cómo enlazar método, recurso y evaluación en **esa** campaña. Su licencia, su tamaño, sus permisos y su depósito no acreditan la situación de la presente campaña. [Artículo](https://doi.org/10.1038/s41597-026-08297-7) · [Recurso institucional](https://laboratorio-ia.epn.edu.ec/es/recursos/dataset/2020_emg_dataset_612)
+
+**Decisión editorial.** Hay material para revisión interna de un artículo metodológico. Antes del envío, el investigador responsable y la instancia institucional correspondiente deben confirmar ética y consentimiento, alcance de uso, modalidad de acceso, derechos sobre código y declaraciones de autoría. Si la documentación restringe un descriptor, debe respetarse ese alcance. La decisión y las autorizaciones no se deducen de la auditoría técnica.
